@@ -1,0 +1,20 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "parazoo",
+            "database": "C:/Users/LENOVO/Desktop/sql/practica_1.pptx/data/parazoo.db"
+        },
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "moviebig",
+            "database": "C:/Users/LENOVO/Desktop/sql/practica_2.pptx/data/moviebig.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true,
+    "sqltools.dependencyManager": {
+        "packageManager": "npm.cmd"
+    }
+}
